@@ -101,11 +101,10 @@ bool isDirectlyConnected(int fromF, int fromR, int toF, int toR, const char hori
 }
 
     // different floors
-
-    int lowR = fromR;
-    int lowF = fromF;
     int highR = toR;
     int highF = toF;
+    int lowR = fromR;
+    int lowF = fromF;
     if(fromF > toF){
         lowF = toF;
         lowR = toR;
