@@ -1,0 +1,22 @@
+==========GAME SUMMARY==========
+Game Status: Result: VICTORY
+FINAL SCORE: 480
+Remaining Energy: 15
+Remaining Time: 6
+Objectives:
+Master Key collected......Yes
+Clue digit 4 found......Yes
+Clue digit 2 found......Yes
+Clue digit 7 found......Yes
+Cabinet unlocked......Yes
+Train Key collected......Yes
+Fuse collected......No
+Fuse installed......No
+Lift Pass collected......No
+Lift 2 active......No
+Passenger rescued......Yes
+Cat Carrier collected......Yes
+Cat secured......Yes
+Train prepared......Yes
+Mission won......Yes
+Mission failed......No
