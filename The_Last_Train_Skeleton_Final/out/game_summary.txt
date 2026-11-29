@@ -1,0 +1,22 @@
+==========GAME SUMMARY==========
+Game Status: Result: DEFEAT
+FINAL SCORE: 10
+Remaining Energy: 94
+Remaining Time: 45
+Objectives:
+Master Key collected......Yes
+Clue digit 4 found......No
+Clue digit 2 found......No
+Clue digit 7 found......No
+Cabinet unlocked......No
+Train Key collected......No
+Fuse collected......No
+Fuse installed......No
+Lift Pass collected......No
+Lift 2 active......No
+Passenger rescued......No
+Cat Carrier collected......No
+Cat secured......No
+Train prepared......No
+Mission won......No
+Mission failed......Yes

@@ -36,7 +36,7 @@ void runSimulation(int& playerFloor, int& playerRoom,
                         cout << "Invalid start room, try again: ";
                     }
 
-                    cout << "Commands: move F R | inspect | collect X | use X | unlock CODE | board | save | quit" << endl;
+                    cout << "Commands: move F R | inspect | collect X | use X | unlock CODE | board | save | load | quit" << endl;
 
                     bool quit = false;
 
@@ -108,6 +108,15 @@ void runSimulation(int& playerFloor, int& playerRoom,
                                 cout << "Game saved." << endl;
                             } else {
                                 cout << "Could not save the game." << endl;
+                            }
+                        }
+                        else if (stringEquals(cmd, "load")) {
+                            if (loadGameStateFromFile("out/savegame.txt", playerFloor, playerRoom, energy, time, score,
+                                                      inventory, inventoryCount, objectives, emergencyTripsLeft,
+                                                      roomEntities, entityCounts)) {
+                                cout << "Game loaded." << endl;
+                            } else {
+                                cout << "Could not load the game." << endl;
                             }
                         }
                         else if (stringEquals(cmd, "quit")) {

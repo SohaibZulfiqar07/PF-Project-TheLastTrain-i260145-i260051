@@ -78,6 +78,7 @@ using namespace std;
     }
 
     void renderAsciiBuilding(int playerFloor, int playerRoom){
+        cout<<"   ";
         for(int r = 1; r <= ROOMS_PER_FLOOR; r++){
         cout << " R" << r << "   ";
     }
